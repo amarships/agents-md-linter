@@ -1,0 +1,72 @@
+{
+  "name": "agents-md-linter",
+  "version": "0.1.0",
+  "description": "Make your repo understandable to AI coding agents. Scan, generate, and audit AGENTS.md files.",
+  "keywords": [
+    "agents",
+    "ai",
+    "coding-agents",
+    "claude",
+    "cursor",
+    "codex",
+    "aider",
+    "openai",
+    "linter",
+    "cli",
+    "developer-tools"
+  ],
+  "homepage": "https://github.com/agents-md-linter/agents-md-linter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agents-md-linter/agents-md-linter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/agents-md-linter/agents-md-linter/issues"
+  },
+  "license": "MIT",
+  "author": "agents-md-linter contributors",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "agents-md-linter": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest",
+    "test:coverage": "node --experimental-vm-modules node_modules/.bin/jest --coverage",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write src/**/*.ts",
+    "prepublishOnly": "npm run build",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^5.3.0",
+    "glob": "^10.3.12"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "@typescript-eslint/eslint-plugin": "^7.6.0",
+    "@typescript-eslint/parser": "^7.6.0",
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0",
+    "@jest/globals": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
